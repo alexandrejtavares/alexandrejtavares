@@ -1,41 +1,40 @@
-<h1 align="center">Hi there, I'm Alexandre Tavares 👋</h1>
+<h1 align="center">Hi, I'm Alexandre Tavares 👋</h1>
 <p align="center">
-  <em>DevOps Engineer • 23 + years in software, automation & cloud • Brazilian living in Porto 🇵🇹 • open‑source & AI enthusiast</em>
+  <em>Senior DevOps / Platform Engineer • 23+ years in software and infrastructure • based in Portugal 🇵🇹 (EU citizen) • fully remote</em>
 </p>
 
 ---
 
-### 🛠️ Core skills
-- **Infrastructure & DevOps:** Docker • Kubernetes • GitHub Actions • Jenkins • Terraform • Ansible
-- **Cloud & Virtualization:** AWS · Azure · Private Clouds · KVM / QEMU / Libvirt  
-- **Languages & Frameworks:** Python (Flask, FastAPI) · Java · JavaScript · Bash/Shell  
-- **Practices:** IaC · CI/CD · Observability · Code Quality (SonarQube, Bandit) · Agile (Scrum & Kanban)
+### 🚀 What I do
+I build and run cloud platforms: Kubernetes, Infrastructure as Code, CI/CD and observability, for production workloads across multiple regions.
+
+- **Infrastructure as Code:** designed and built an IaC platform on Azure with Terraform from scratch, standardising how environments are provisioned.
+- **CI/CD at scale:** migrated 80+ Jenkins pipelines in a regulated insurance environment (BNP Paribas Cardif) and worked on CI for 400+ repositories at Pinterest.
+- **Observability:** Prometheus, Grafana, Loki and alerting that lets teams find and fix problems on their own.
+- **Reliability:** multi-region infrastructure, on-call, incident response and runbooks.
+- **AI-assisted engineering:** I use Claude Code daily to automate ops and developer workflows.
 
 ---
 
-### 💡 About me
-* Former Tech Lead and DevOps engineer at large‑scale organisations; built and optimised CI / CD pipelines, Infrastructure‑as‑Code and observability stacks.
-* Passionate about **AI‑driven automation** — currently exploring LLMs to streamline day‑to‑day ops and developer workflows.  
-* Off the keyboard, you’ll find me caring of aquariums, reading or walking on the nature with my family.
+### 🛠️ Stack
+- **Containers & orchestration:** Kubernetes (EKS, AKS) · Docker · Helm · ArgoCD
+- **IaC & config:** Terraform · Ansible
+- **CI/CD:** GitHub Actions · GitLab CI · Jenkins · Buildkite
+- **Cloud:** AWS · Azure · DigitalOcean · IBM Cloud
+- **Observability:** Prometheus · Grafana · Loki · ELK/OpenSearch
+- **Security & quality:** HashiCorp Vault · SonarQube · Checkmarx
+- **Data:** PostgreSQL · MySQL · MongoDB · Redis
+- **Languages:** Python · Bash · PowerShell
 
 ---
 
-### ✉️ Flagship Project — AI‑MailMarshal
-A fully open‑source, multi‑agent assistant that **tames your inbox**:
-
-* Connects to **any IMAP account** (Gmail, Yahoo, corporate)  
-* **Classifies** messages with fast heuristics + DeepSeek‑LLM 7B‑chat  
-* **Creates / renames / deletes categories** through a single truth file `categories.yaml`  
-* Produces live **reports** (`report.md` + JSON logs)  
-* Ships under the **MIT License** and stays **100 % free** (no paid APIs) 💸  
-
-> Repository: [`ai‑mailmarshal`](https://github.com/alexandrejtavares/ai-mailmarshal)  
-> Status: **active development** — PRs & feedback welcome! 🚀
+### 📂 Projects here
+- [`ai-mailmarshal`](https://github.com/alexandrejtavares/ai-mailmarshal): multi-agent assistant that triages any IMAP inbox with a local LLM, built on top of crewai-gmail-automation. MIT licensed.
+- [`mariadb_backup_automation`](https://github.com/alexandrejtavares/mariadb_backup_automation): automated MariaDB backups (PowerShell).
+- [`certificate_management`](https://github.com/alexandrejtavares/certificate_management): install, update or remove certificates on Linux.
 
 ---
 
-### 📫 Let’s connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/alexandrejtavares)
-[![Email](https://img.shields.io/badge/e‑mail‑me!-D14836?logo=gmail&logoColor=white)](mailto:alexandrejtavares@gmail.com)
-
-<sub>Add contribution streaks, top languages, visitor counters or other GitHub badges here if you like.</sub>
+### 📫 Let's connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandrejtavares/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alexandrejtavares@gmail.com)
